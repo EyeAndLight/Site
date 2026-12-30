@@ -1,79 +1,33 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Eye&Light team</title>
-  <style>
-    /* Stili generali */
-    body {
-      margin: 0;
-      padding: 0;
-      background-color: #000; /* Sfondo nero per eliminare i bordi visibili */
-    }
-    /* Contenitore del sito Canva */
-    .canva-container {
-      position: relative;
-      width: 100%; /* Larghezza adattata alla finestra */
-      height: 0; /* Altezza dinamica basata sul padding */
-      padding-top: 100%; /* Altezza proporzionale alla larghezza */
-      overflow: hidden; /* Nasconde contenuti che eccedono il contenitore */
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
-    /* Stile dell'iframe */
-    iframe {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%; /* Larghezza sempre adattata */
-      height: 100%; /* Altezza proporzionale alla larghezza */
-      border: none; /* Nessun bordo */
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eye &amp; Light Team</title>
+<meta name="description" content="Eye &amp; Light Team: Drive Drift, The Eagle Adventure, Tilt Time e le tech demo per Android.">
+<link rel="icon" href="img/icona.png">
+<link rel="stylesheet" href="stile.css">
+<script>
+// Lingua: quella scelta l'ultima volta, altrimenti quella del telefono (italiano o inglese)
+{let l;try{l=localStorage.getItem('lingua')}catch(e){}
+document.documentElement.lang=l||((navigator.language||'').startsWith('it')?'it':'en')}
+</script>
 </head>
 <body>
-  <!-- Contenitore per l'iframe -->
-  <div class="canva-container">
-    <iframe id="canva-iframe" loading="lazy" 
-            src="" allowfullscreen="allowfullscreen" allow="fullscreen">
-    </iframe>
-  </div>
-  
-  <!-- Link di credito -->
-  <p id="link-credit" style="text-align: center; color: #fff; margin-top: 1em;"></p>
-
-  <script>
-    // Funzione per ottenere la lingua preferita dal browser
-    function getLanguage() {
-      let lang = navigator.language || navigator.userLanguage;// esempio altra lingua lang = "en-US";
-			//lang = "en-US";
-      return lang.split('-')[0]; // Restituisce solo il codice della lingua (es. "en" per inglese, "it" per italiano)
-    }
-
-    // Cambia l'URL dell'iframe e il link di credito in base alla lingua
-    function setIframeUrl() {
-      const lang = getLanguage();
-      const iframe = document.getElementById('canva-iframe');
-      const credit = document.getElementById('link-credit');
-      
-      if (lang === 'it') {
-        iframe.src = "https://www.canva.com/design/DAGadsxwfXc/AC6tR6emAzyNRBT6sKNZzw/view?embed";
-        credit.innerHTML = `<a href="https://www.canva.com/design/DAGadsxwfXc/AC6tR6emAzyNRBT6sKNZzw/view?utm_content=DAGadsxwfXc&utm_campaign=designshare&utm_medium=embeds&utm_source=link" target="_blank" rel="noopener" style="color: #fff;">Site Eye&amp;Light Ita</a> di Vincent X`;
-				iframe.style.width = '100%'; // Larghezza al 100%
-				iframe.style.height = `386%`; // Altezza calcolata
-      } else {
-        iframe.src = "https://www.canva.com/design/DAGaeDFPs4Q/mRtW57n30T1XwOC9C9cnLA/view?embed";
-        credit.innerHTML = `<a href="https://www.canva.com/design/DAGaeDFPs4Q/mRtW57n30T1XwOC9C9cnLA/view?utm_content=DAGaeDFPs4Q&utm_campaign=designshare&utm_medium=embeds&utm_source=link" target="_blank" rel="noopener" style="color: #fff;">Site Eye&amp;Light Eng</a> by Vincent X`;
- 				iframe.style.width = '100%'; // Larghezza al 100%
-				iframe.style.height = `250%`; // Altezza calcolata
-     }
-    }
-
-    // Esegui la funzione per impostare l'URL all'avvio
-    window.onload = setIframeUrl;
-  </script>
+<header><a class="brand" href="index.html">Eye &amp; Light Team</a><nav><a href="#drivedrift">Drive Drift</a><a href="#eagle">The Eagle Adventure</a><a href="#tilttime">Tilt Time</a><a href="#sponza">Tech demo</a></nav><div class="lang"><button id="it" aria-label="Italiano">IT</button><button id="en" aria-label="English">EN</button></div></header>
+<main>
+<section class="hero" id="drivedrift"><img class="shot" src="img/drivedrift-gara.jpg" width="1400" height="704" alt="Drive Drift"><div class="in"><h1><img src="img/drivedrift-logo.png" width="541" height="214" alt="Drive Drift"></h1><p><span lang="it">Gare di drift su Android: tieni la derapata, evita gli urti e arriva primo.</span><span lang="en">Drift racing on Android: hold the slide, avoid the crashes and finish first.</span></p><div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.EyeAndLight.DD"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17l15-8.5z"/></svg><span lang="it">Scarica dal Play Store</span><span lang="en">Get it on the Play Store</span></a><a class="btn alt" href="https://www.youtube.com/watch?v=11aIobrewtI"><span lang="it">Guarda il trailer</span><span lang="en">Watch the trailer</span></a></div></div></section>
+<section class="in"><div class="four"><div><h3><span lang="it">Avversari intelligenti</span><span lang="en">Smart opponents</span></h3><p><span lang="it">L’AI si adatta e ti sfida fino all’ultima curva.</span><span lang="en">The AI adapts and challenges you to the last corner.</span></p></div><div><h3><span lang="it">Fisica realistica</span><span lang="en">Realistic physics</span></h3><p><span lang="it">Scocca, ammortizzatori e pneumatici reagiscono alla strada.</span><span lang="en">Body, suspension and tyres react to the road.</span></p></div><div><h3><span lang="it">Grafica da console</span><span lang="en">Console-style graphics</span></h3><p><span lang="it">Ombre morbide, nuvole, raggi di sole e riflessi in tempo reale.</span><span lang="en">Soft shadows, clouds, sun shafts and real-time reflections.</span></p></div><div><h3><span lang="it">Anche su telefoni meno recenti</span><span lang="en">Older phones too</span></h3><p><span lang="it">Regoli la qualità video per avere più dettagli o più fluidità.</span><span lang="en">Set the video quality for more detail or a smoother race.</span></p></div></div></section>
+<section class="in split"><div><h2><span lang="it">Nuove livree in arrivo</span><span lang="en">New liveries on the way</span></h2><p><span lang="it">Il prossimo aggiornamento porta nel garage nove livree, con vernici e cerchi nuovi. Prima della gara scegli tu come presentarti.</span><span lang="en">The next update brings nine liveries to the garage, along with new paints and wheels. You choose how to show up on the grid.</span></p></div><div class="cars"><img src="img/livrea-1.jpg" width="510" height="285" loading="lazy" alt="Stripes"><img src="img/livrea-2.jpg" width="510" height="285" loading="lazy" alt="Retro Rally"><img src="img/livrea-3.jpg" width="510" height="285" loading="lazy" alt="Checkered"><img src="img/livrea-4.jpg" width="510" height="285" loading="lazy" alt="Race Number"><img src="img/livrea-5.jpg" width="510" height="285" loading="lazy" alt="Claw Marks"><img src="img/livrea-6.jpg" width="510" height="285" loading="lazy" alt="Splatter"><img src="img/livrea-7.jpg" width="510" height="285" loading="lazy" alt="Tribal"><img src="img/livrea-8.jpg" width="510" height="285" loading="lazy" alt="Flames"><img src="img/livrea-9.jpg" width="510" height="285" loading="lazy" alt="Geometric"></div></section>
+<section class="blue" id="eagle"><div class="in split"><div><h2>The Eagle Adventure</h2><p><span lang="it">Vola con l’aquila tra foreste, deserti vulcanici, neve e cieli sopra le nuvole. Schivi gli ostacoli, raccogli i power-up e scali la classifica mondiale.</span><span lang="en">Fly as an eagle over forests, volcanic deserts, snow and skies above the clouds. Dodge the obstacles, grab the power-ups and climb the world leaderboard.</span></p><div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.EyeAndLight.TEF"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17l15-8.5z"/></svg><span lang="it">Scarica dal Play Store</span><span lang="en">Get it on the Play Store</span></a><a class="btn alt" href="https://www.youtube.com/watch?v=OMiikiWb2q8"><span lang="it">Guarda il trailer</span><span lang="en">Watch the trailer</span></a></div></div><div class="gal"><img src="img/eagle-1.jpg" width="1220" height="484" loading="lazy" alt="The Eagle Adventure"><img src="img/eagle-2.jpg" width="16" height="9" loading="lazy" alt="The Eagle Adventure"><img src="img/eagle-3.jpg" width="16" height="9" loading="lazy" alt="The Eagle Adventure"></div></div></section>
+<section id="tilttime"><div class="in split"><div><h2>Tilt Time</h2><p><span lang="it">Il nostro marble game: guida la sfera sulla pista di legno senza cadere e batti il tuo miglior tempo. È ancora in sviluppo.</span><span lang="en">Our marble game: steer the ball along the wooden track without falling and beat your best time. Still in development.</span></p><div class="cta"><a class="btn alt" href="https://www.youtube.com/watch?v=SwLzL7YRTjU"><span lang="it">Guarda il video</span><span lang="en">Watch the video</span></a></div></div><div class="gal"><img src="img/tilttime-1.jpg" width="1280" height="565" loading="lazy" alt="Tilt Time"><img src="img/tilttime-2.jpg" width="16" height="9" loading="lazy" alt="Tilt Time"><img src="img/tilttime-3.jpg" width="16" height="9" loading="lazy" alt="Tilt Time"></div></div></section>
+<section class="silver" id="sponza"><div class="in split"><div><h2>Tech demo: Sponza 7.5</h2><p><span lang="it">Il banco di prova della nostra grafica: tutto calcolato in tempo reale, su uno smartphone Android.</span><span lang="en">The test bench for our graphics: everything computed in real time, on an Android phone.</span></p><ul><li><span lang="it">Materiali realistici (PBR)</span><span lang="en">Realistic materials (PBR)</span></li><li><span lang="it">Riflessi (SSR)</span><span lang="en">Reflections (SSR)</span></li><li><span lang="it">Occlusione ambientale (SSAO)</span><span lang="en">Ambient occlusion (SSAO)</span></li><li><span lang="it">Luce indiretta (SSGI)</span><span lang="en">Indirect light (SSGI)</span></li><li><span lang="it">Luce volumetrica</span><span lang="en">Volumetric light</span></li><li><span lang="it">Ombre morbide</span><span lang="en">Soft shadows</span></li></ul><div class="cta"><a class="btn alt" href="https://www.youtube.com/watch?v=mCzESTFOOrE"><span lang="it">Guarda la demo</span><span lang="en">Watch the demo</span></a></div></div><img src="img/sponza.jpg" width="1280" height="668" loading="lazy" alt="Sponza 7.5"></div></section>
+</main>
+<footer><p class="brand">Eye &amp; Light Team</p><p><a href="https://www.youtube.com/@eyelightteam5424">YouTube</a><a href="https://www.facebook.com/share/1DwoS3zJ8o/">Facebook</a><a href="https://www.tiktok.com/@eyeandlight_team">TikTok</a><a href="https://play.google.com/store/apps/developer?id=Eye+%26+Light+Team">Play Store</a><a href="privacy.html">Privacy</a></p><p><a href="mailto:eyeandlight@gmail.com">eyeandlight@gmail.com</a></p><p>© 2021-2026 Eye &amp; Light Team</p></footer>
+<script>
+{const h=document.documentElement,b=['it','en'].map(i=>document.getElementById(i));
+const set=l=>{h.lang=l;b.forEach(x=>x.setAttribute('aria-pressed',x.id===l))};
+b.forEach(x=>x.onclick=()=>{set(x.id);try{localStorage.setItem('lingua',x.id)}catch(e){}});set(h.lang)}
+</script>
 </body>
 </html>
-
