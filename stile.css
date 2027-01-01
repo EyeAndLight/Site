@@ -30,6 +30,9 @@ nav a:hover{text-decoration:underline}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:10px 24px;border-radius:6px;background:linear-gradient(#fff,#c3cedb);color:#0b1a30;font-weight:700;text-decoration:none}
 .btn:hover{background:#fff}.btn svg{width:20px;fill:#174f9e}
 .alt,.alt:hover{background:#08090c99;color:#fff;box-shadow:inset 0 0 0 2px #dce3ea}.alt:hover{background:#08090c}
+#video{padding-bottom:0}#video h2{margin-bottom:20px;color:#fff}
+.video{display:block;position:relative;width:100%;aspect-ratio:16/9;border:0;overflow:hidden;background:#000}.video img{width:100%;height:100%;object-fit:cover}
+.video b{position:absolute;left:clamp(12px,3vw,32px);bottom:clamp(12px,3vw,32px);display:flex;align-items:center;gap:12px;min-height:56px;padding:10px 24px 10px 18px;border-radius:6px;background:linear-gradient(#fff,#c3cedb);color:#0b1a30;font-weight:700}.video:hover b{background:#fff}.video svg{width:28px;fill:#174f9e}
 .four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}.four p{margin:0}
 .split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
 .split h2{margin-bottom:16px;color:#fff}.split .cta{margin-top:24px}
@@ -46,5 +49,5 @@ footer p{margin:0}footer p a{display:inline-block;padding:10px 0;margin-right:22
 .doc section{padding-top:36px;margin-top:28px;border-top:1px solid var(--bordo)}.doc h3{margin-top:28px}
 .doc ul{padding-left:22px}.doc a{color:#8ec1ff;overflow-wrap:anywhere}.jump a{display:inline-block;padding:10px 0;margin-right:22px}
 @media(max-width:860px){.hero .shot{height:auto;min-height:0;aspect-ratio:8/5;object-position:94% 50%}.hero:after{height:62.5vw;inset:0 0 auto;background:linear-gradient(0deg,#08090c 1%,#08090c00 26%)}.hero .in{position:relative;margin-top:-34px}nav{display:none}.four{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 22px}.split{grid-template-columns:minmax(0,1fr)}.split .gal,.split>img{order:-1}}
-@media(max-width:560px){.four{grid-template-columns:minmax(0,1fr)}.hero .shot{aspect-ratio:1/1}.hero:after{height:100vw}.btn{width:100%}.hero p{font-size:18px}.brand{font-size:18px}}
+@media(max-width:560px){a.video{aspect-ratio:auto;background:none}a.video b{position:static;margin-top:12px;justify-content:center}.four{grid-template-columns:minmax(0,1fr)}.hero .shot{aspect-ratio:1/1}.hero:after{height:100vw}.btn{width:100%}.hero p{font-size:18px}.brand{font-size:18px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
